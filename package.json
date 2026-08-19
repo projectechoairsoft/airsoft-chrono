@@ -1,0 +1,23 @@
+{
+  "name": "airsoft-chrono",
+  "version": "1.5.1",
+  "description": "Project Echo Airsoft Calculator - FPS to Joules converter and chrono log",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML - no build step required'",
+    "lint": "echo 'No linting configured for static HTML'"
+  },
+  "keywords": [
+    "airsoft",
+    "fps",
+    "joules",
+    "calculator",
+    "chrono"
+  ],
+  "author": "Project Echo Airsoft",
+  "license": "ISC",
+  "devDependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
